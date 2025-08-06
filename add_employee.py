@@ -1,3 +1,3 @@
-def add_employee(employee, name):
-    employess.append(name):
+def add_employee(employees, name):
+    employees.append(name)
     return employees
